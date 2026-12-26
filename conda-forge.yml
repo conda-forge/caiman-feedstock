@@ -1,5 +1,3 @@
-build_platform:
-  osx_arm64: osx_64
 channel_priority: flexible
 conda_forge_output_validation: true
 github:
@@ -7,6 +5,7 @@ github:
   tooling_branch_name: main
 provider:
   win: azure
+  osx_arm64: default
 test: native_and_emulated
 conda_build:
   pkg_format: '2'
