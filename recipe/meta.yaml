@@ -1,5 +1,5 @@
 {% set name = "CaImAn" %}
-{% set version = "1.13.2" %}
+{% set version = "1.13.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/flatironinstitute/{{ name }}/archive/v{{ version }}.tar.gz
-  sha256: 6d31a8093749d07cef5c487cd007d6ae76cf2d39eb198f73e0ecb6f5630ccc5d
+  sha256: 67f532ae07df610ce65fe8cabc68550f9727f395277279f108dd2003f356ee94
 
 build:
   number: 0
